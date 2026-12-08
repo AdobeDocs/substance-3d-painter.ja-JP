@@ -4,9 +4,9 @@ description: Substance 3D Painterのすべてのバージョンに加えられ�
 title: すべての変更
 user-guide-description: ''
 user-guide-title: ''
-source-git-commit: 479eb327180dd223bbff362e3f200995565cbcfa
+source-git-commit: b3f1628354631ca5297217cac7895b242f8b9392
 workflow-type: tm+mt
-source-wordcount: '40779'
+source-wordcount: '40961'
 ht-degree: 0%
 ---
 
@@ -19,6 +19,35 @@ Substance 3D Painterの以前のすべてのリリースのリリースノート
 > Painterに影響を与える可能性がある既知の問題を確認するには、[専用のドキュメントページ](known-issues.md)を参照してください。
 
 ## バージョン12
+
+### 12.2.1
+
+リリース日： **2026/12/08**
+
+概要： **マイナーリリース**
+
+**追加：**
+
+* &lbrack;ベイク処理&rbrack; Highpoly Matching Error Visualization uses Match-by-Name
+
+**修正済み：**
+
+* &lbrack;クラッシュ&rbrack;カメラ名に特殊記号を含むメッシュを書き出すと、クラッシュが発生する場合がある
+* &lbrack;クラッシュ&rbrack;&amp;lbrack；保存済み検索&amp;rbrack；保存済みクエリが選択されている間にライブラリリストを展開
+* &lbrack;クラッシュ&amp;rbrack；特定のレイヤースタックを含むレイヤーを削除する
+* &lbrack;ベイク&rbrack;1つのUV アイランドにペイントするときにジオメトリの穴をケージする(&amp;r)
+* ケージモードから自動モードに切り替えると、ベイク処理&rbrack; ケージが消える(&lbrack;)
+* &lbrack;Mac&rbrack;&lbrack;ベイク処理&rbrack;ベイク処理モードでのケージペイントのビューポートのパフォーマンスの問題
+* プロジェクトが変更されていない場合でも、終了時にプロジェクト&amp;rbrack；保存ポップアップが表示される
+* &lbrack;ビューポート&rbrack; ベイク処理モードビューポートの下部にカーソルのラグがある
+* &lbrack;エンジン&amp;rbrack；特定のレイヤースタックの再計算時にGPUデバイスが失われる
+* &lbrack;Mac&rbrack;&lbrack;OpenPBR&amp;rbrack；特定のサブサーフェス半径スケール値を持つビューポートのテクスチャアーティファクト
+* &lbrack;Library&rbrack; Painterで環境マップのサムネールの生成が停止することがある
+* &lbrack;Windows&rbrack;&lbrack;Nvidia&rbrack;ブラシおよびマテリアルプレビューの生成により、TDRが発生する可能性がある
+* &amp;lbrack；書き出し&rbrack; &lbrack;USD&rbrack; OpenPBRプロジェクト/設定を書き出すときに、薄壁設定が常に無効になる
+* &lbrack;Export&rbrack; ASM使用のOpenPBR終了を使用してプロジェクトからエクスポートされたSbsar
+* &lbrack;Python&rbrack; OpenPBRの変更後にチャンネルのリストを繰り返す際に問題が発生します
+* &lbrack;Python&amp;rbrack；一部の非推奨の関数は警告を表示しますが、そのユーザを表示しません
 
 ### 12.2.0
 

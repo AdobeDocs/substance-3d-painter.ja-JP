@@ -2,9 +2,9 @@
 title: バージョン 12.2
 description: バージョン12.2のリリースノート
 helpx_description: "Substance 3D Painter"
-source-git-commit: 4fa8be7a1541a441d2476bc10ddddbed39c82366
+source-git-commit: b3f1628354631ca5297217cac7895b242f8b9392
 workflow-type: tm+mt
-source-wordcount: '2068'
+source-wordcount: '2316'
 ht-degree: 0%
 ---
 
@@ -94,7 +94,7 @@ ht-degree: 0%
 
 >[!NOTE]
 >
-> **多角形の塗りつぶし**&#x200B;ツールについて詳しくは、[専用のドキュメントページ](https://experienceleague.adobe.com/ja/docs/substance-3d-painter/using/painting/paint-tools/polygon-fill)を参照してください。
+> **多角形の塗りつぶし**&#x200B;ツールについて詳しくは、[専用のドキュメントページ](https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/painting/paint-tools/polygon-fill)を参照してください。
 
 ### ベイクモードでの新しいケージペイント
 
@@ -158,7 +158,7 @@ ht-degree: 0%
 
 >[!NOTE]
 >
-> ベイクの詳細については、[専用ドキュメントページ](https://experienceleague.adobe.com/ja/docs/substance-3d-painter/using/baking/baking)を参照してください。
+> ベイクの詳細については、[専用ドキュメントページ](https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/baking/baking)を参照してください。
 
 ### ビューポートでハイライト表示される新しいテクスチャセット
 
@@ -228,9 +228,38 @@ ht-degree: 0%
 
   新しい`mesh_uv_neighbor`エンジンマップ入力をSubstanceマテリアルとフィルターで使用できます。 これは、シームの反対側を見つけるためのUV移流テクスチャとして機能します。 赤チャンネルと緑チャンネルは、シームを通して隣のピクセルに到達するために使用されるUV移流を格納します。
 
-  これらのテクスチャの詳細については、[専用ドキュメントページ](https://experienceleague.adobe.com/ja/docs/substance-3d-painter/using/content/creating-custom-effects/mesh-based-input)を参照してください。
+  これらのテクスチャの詳細については、[専用ドキュメントページ](https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/content/creating-custom-effects/mesh-based-input)を参照してください。
 
 ## リリースノート
+
+### 12.2.1
+
+リリース日： **2026/12/08**
+
+概要： **マイナーリリース**
+
+**追加：**
+
+* &amp;lbrack;ベイク処理&amp;rbrack; Highpoly Matching Error Visualization uses Match-by-Name
+
+**修正済み：**
+
+* &amp;lbrack;クラッシュ&amp;rbrack;カメラ名に特殊記号を含むメッシュを書き出すと、クラッシュが発生する場合がある
+* &amp;lbrack;クラッシュ&amp;rbrack;&amp;lbrack；保存済み検索&amp;rbrack；保存済みクエリが選択されている間にライブラリリストを展開
+* &amp;lbrack;クラッシュ&amp;rbrack；特定のレイヤースタックを含むレイヤーを削除する
+* &amp;lbrack;ベイク&amp;rbrack;1つのUV アイランドにペイントするときにジオメトリの穴をケージする(&amp;r)
+* ケージモードから自動モードに切り替えると、ベイク処理&amp;rbrack; ケージが消える(&amp;lbrack;)
+* &amp;lbrack;Mac&amp;rbrack;&amp;lbrack;ベイク処理&amp;rbrack;ベイク処理モードでのケージペイントのビューポートのパフォーマンスの問題
+* プロジェクトが変更されていない場合でも、終了時にプロジェクト&amp;rbrack；保存ポップアップが表示される
+* &amp;lbrack;ビューポート&amp;rbrack; ベイク処理モードビューポートの下部にカーソルのラグがある
+* &amp;lbrack;エンジン&amp;rbrack；特定のレイヤースタックの再計算時にGPUデバイスが失われる
+* &amp;lbrack;Mac&amp;rbrack;&amp;lbrack;OpenPBR&amp;rbrack；特定のサブサーフェス半径スケール値を持つビューポートのテクスチャアーティファクト
+* &amp;lbrack;Library&amp;rbrack; Painterで環境マップのサムネールの生成が停止することがある
+* &amp;lbrack;Windows&amp;rbrack;&amp;lbrack;Nvidia&amp;rbrack;ブラシおよびマテリアルプレビューの生成により、TDRが発生する可能性がある
+* &amp;lbrack；書き出し&amp;rbrack; &amp;lbrack;USD&amp;rbrack; OpenPBRプロジェクト/設定を書き出すときに、薄壁設定が常に無効になる
+* &amp;lbrack;Export&amp;rbrack; ASM使用のOpenPBR終了を使用してプロジェクトからエクスポートされたSbsar
+* &amp;lbrack;Python&amp;rbrack; OpenPBRの変更後にチャンネルのリストを繰り返す際に問題が発生します
+* &amp;lbrack;Python&amp;rbrack；一部の非推奨の関数は警告を表示しますが、そのユーザを表示しません
 
 ### 12.2.0
 
@@ -241,45 +270,45 @@ ht-degree: 0%
 **追加：**
 
 * ベイク、ケージペイント
-* &lbrack;ケージペイント&amp;rbrack；基本ケージペイント UIを作成
-* &lbrack;ケージペイント&amp;rbrack；新しいケージ表示オプション
-* &lbrack;ケージペイント&amp;rbrack；編集可能な選択/塗りつぶしツール
-* &lbrack;ケージペイント&rbrack;ツールバーにブレンドモードを表示
-* &lbrack;ケージペイント&rbrack; HDRスライダUIの変更
-* &lbrack;ケージペイント&rbrack;ビジュアライゼーションシェーダー
-* &lbrack;ケージペイント&rbrack; スタックのリセットオプション
+* &amp;lbrack;ケージペイント&amp;rbrack；基本ケージペイント UIを作成
+* &amp;lbrack;ケージペイント&amp;rbrack；新しいケージ表示オプション
+* &amp;lbrack;ケージペイント&amp;rbrack；編集可能な選択/塗りつぶしツール
+* &amp;lbrack;ケージペイント&amp;rbrack;ツールバーにブレンドモードを表示
+* &amp;lbrack;ケージペイント&amp;rbrack; HDRスライダUIの変更
+* &amp;lbrack;ケージペイント&amp;rbrack;ビジュアライゼーションシェーダー
+* &amp;lbrack;ケージペイント&amp;rbrack; スタックのリセットオプション
 * 多角形フィルツールの改善
-* &amp;lbrack；ポリゴンフィル&rbrack;ポリゴンパッチを追加
-* &amp;lbrack；ポリゴンフィル&rbrack;ポリゴンループを追加
-* &amp;lbrack；ポリゴンフィル&rbrack; 対称サポート（ループ/パッチ）
-* &amp;lbrack；ポリゴンフィル&rbrack;対称エッジプレビュー
-* &amp;lbrack；ポリゴンフィル&rbrack;ループと部分ループのある三角形を削除
-* &amp;lbrack；ポリゴンフィル&rbrack;アクティブなテクスチャセットのみに表示されるワイヤーフレーム
+* &amp;lbrack；ポリゴンフィル&amp;rbrack;ポリゴンパッチを追加
+* &amp;lbrack；ポリゴンフィル&amp;rbrack;ポリゴンループを追加
+* &amp;lbrack；ポリゴンフィル&amp;rbrack; 対称サポート（ループ/パッチ）
+* &amp;lbrack；ポリゴンフィル&amp;rbrack;対称エッジプレビュー
+* &amp;lbrack；ポリゴンフィル&amp;rbrack;ループと部分ループのある三角形を削除
+* &amp;lbrack；ポリゴンフィル&amp;rbrack;アクティブなテクスチャセットのみに表示されるワイヤーフレーム
 * &amp;lbrack；ポリゴンフィル&amp;rbrack；クリックできない三角形の赤いエッジハイライト
 * &amp;lbrack；ポリゴン塗りつぶし&amp;rbrack；塗りつぶしモードのオプションを無効にしない
 * &amp;lbrack；ポリゴンフィル&amp;rbrack；すべてのチャンネルプロパティをポリゴンフィルで設定できるようにします
 * &amp;lbrack；ポリゴン塗りつぶし&amp;rbrack；前のストロークを再開は、ポリゴン塗りつぶしで機能します
-* &amp;lbrack；ポリゴンフィル&rbrack;アクティブでないテクスチャセット上に禁止カーソルを表示
-* &amp;lbrack；ポリゴンフィル&rbrack; ALTインスタントプレビュー
-* &amp;lbrack；ポリゴンフィル&rbrack;ポリループへの一時的な切り替え用ショートカット(SHIFT+A)
-* &lbrack;ビューポート&rbrack; テクスチャセット/UV タイル選択ハイライトを表示
-* &lbrack;ビューポート&rbrack;リアルタイムビューポートでOrder Independent Transparencyのサポートを追加
+* &amp;lbrack；ポリゴンフィル&amp;rbrack;アクティブでないテクスチャセット上に禁止カーソルを表示
+* &amp;lbrack；ポリゴンフィル&amp;rbrack; ALTインスタントプレビュー
+* &amp;lbrack；ポリゴンフィル&amp;rbrack;ポリループへの一時的な切り替え用ショートカット(SHIFT+A)
+* &amp;lbrack;ビューポート&amp;rbrack; テクスチャセット/UV タイル選択ハイライトを表示
+* &amp;lbrack;ビューポート&amp;rbrack;リアルタイムビューポートでOrder Independent Transparencyのサポートを追加
 * &amp;lbrack；ディスプレイ設定&amp;rbrack；ディスプレイ設定を新しいグループに再編成する
-* &amp;lbrack；ツール&rbrack;ブラシストロークに加算描画のサポートを追加
+* &amp;lbrack；ツール&amp;rbrack;ブラシストロークに加算描画のサポートを追加
 * &amp;lbrack；ツール&amp;rbrack；多角形の塗りつぶしで加算ブレンドのサポートを追加
-* &lbrack;USD&amp;rbrack；書き出したUSDを不透明度マップと一緒に使用すると、Arnoldですべての透明度がレンダリングされる
-* &lbrack;Nvidia&amp;rbrack；最新のNvidiaドライバー(616.56 ～ 617.14)に関する警告の追加
+* &amp;lbrack;USD&amp;rbrack；書き出したUSDを不透明度マップと一緒に使用すると、Arnoldですべての透明度がレンダリングされる
+* &amp;lbrack;Nvidia&amp;rbrack；最新のNvidiaドライバー(616.56 ～ 617.14)に関する警告の追加
 * 新しい「メッシュ_uv_neighbor」エンジンマップ入力を追加
 * ベイカーをバージョン3.23.0に更新する
 * エンジンをバージョン9.6.1にアップデートする
 
 **修正済み：**
 
-* &lbrack;ベイク処理&rbrack; Ambient occlusion名で背面を無視が機能しない
-* &lbrack;ベイク処理&rbrack; &lbrack;AMD&rbrack;デバイスがヘビーハイポリメッシュでベイク処理すると失われる
-* &amp;lbrack；パフォーマンス&rbrack; Painter hogs VRAM usage
-* &lbrack;ビューポート&rbrack; HDPI画面でプロジェクトを開く際にテクスチャが見つからない
-* &lbrack;Tool&rbrack;マスクでペイントすると描画モードがグレー表示になる
+* &amp;lbrack;ベイク処理&amp;rbrack; Ambient occlusion名で背面を無視が機能しない
+* &amp;lbrack;ベイク処理&amp;rbrack; &amp;lbrack;AMD&amp;rbrack;デバイスがヘビーハイポリメッシュでベイク処理すると失われる
+* &amp;lbrack；パフォーマンス&amp;rbrack; Painter hogs VRAM usage
+* &amp;lbrack;ビューポート&amp;rbrack; HDPI画面でプロジェクトを開く際にテクスチャが見つからない
+* &amp;lbrack;Tool&amp;rbrack;マスクでペイントすると描画モードがグレー表示になる
 * ネットワークへの書き出し後、一時フォルダーが削除されない
-* &lbrack;USD&amp;rbrack；書き出されたUSDジオメトリは、UV境界に沿って分割されます。
-* &lbrack;USD&amp;rbrack；不正な形式のUSDzをロードするとフリーズする
+* &amp;lbrack;USD&amp;rbrack；書き出されたUSDジオメトリは、UV境界に沿って分割されます。
+* &amp;lbrack;USD&amp;rbrack；不正な形式のUSDzをロードするとフリーズする

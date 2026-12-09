@@ -2,9 +2,9 @@
 title: バージョン 12.2
 description: バージョン12.2のリリースノート
 helpx_description: "Substance 3D Painter"
-source-git-commit: b3f1628354631ca5297217cac7895b242f8b9392
+source-git-commit: e99584a9408ca079027ca196c7be434d3e73fc76
 workflow-type: tm+mt
-source-wordcount: '2316'
+source-wordcount: '2330'
 ht-degree: 0%
 ---
 
@@ -112,9 +112,7 @@ ht-degree: 0%
 
   上のツールバーの&#x200B;**強さ**&#x200B;パラメーターは、ストロークによって適用されるオフセット値を設定します。 通常の&#x200B;**サイズ**、**フロー**、**ストロークの不透明度**、**間隔**&#x200B;のコントロールや、**値を反転**&#x200B;のボタンも使用できます。 対称もサポートされています。
 
-  ![](../assets/v12-2/v12_cage_toolbar.png)
-
-  ![](../assets/v12-2/v12_cage_painting_demo.gif)
+  ![](../assets/v12-2/v12_cage_toolbar.png)![](../assets/v12-2/v12_cage_painting_demo.gif)
 
 * **多角形の塗りつぶしを使用して、メッシュの部分全体を選択して塗りつぶします**
 
@@ -241,6 +239,7 @@ ht-degree: 0%
 **追加：**
 
 * &lbrack;ベイク処理&rbrack; Highpoly Matching Error Visualization uses Match-by-Name
+* &lbrack;Performance&rbrack; Painterがアイドル状態またはフォーカス外になったときにGPUメモリをデフラグ
 
 **修正済み：**
 
